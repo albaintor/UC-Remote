@@ -497,7 +497,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%@ Kopie"
           }
         },
@@ -553,8 +553,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%1$@ wird durch :\n%2$@\nDiese Referenzen zeigen kein Icon an."
+            "state" : "translated",
+            "value" : "Auf %@ wird verwiesen durch:\n%@\nBei diesen Verweisen wird kein Symbol angezeigt."
           }
         },
         "en" : {
@@ -615,8 +615,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%1$@ Mapping mit %2$@"
+            "state" : "translated",
+            "value" : "%@-Zuordnung mit %@"
           }
         },
         "en" : {
@@ -689,7 +689,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%@ s"
           }
         },
@@ -717,7 +717,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%@ gespeichert"
           }
         },
@@ -807,8 +807,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%@ wird den enthaltenen Entitäten hinzugefügt"
+            "state" : "translated",
+            "value" : "%@ wird den verwendeten Entitäten hinzugefügt"
           }
         },
         "es" : {
@@ -835,8 +835,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%@ wird in den enthaltenen Entitäten gehalten"
+            "state" : "translated",
+            "value" : "%@ bleibt in den verwendeten Entitäten bestehen"
           }
         },
         "es" : {
@@ -863,8 +863,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%@ wird aus den enthaltenen Entitäten entfernt"
+            "state" : "translated",
+            "value" : "%@ wird aus den verwendeten Entitäten entfernt"
           }
         },
         "es" : {
@@ -983,8 +983,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%1$lld / %2$lld Aktivitäten erfolgreich verändert"
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld Aktivitäten erfolgreich geändert"
           }
         },
         "en" : {
@@ -1017,7 +1017,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld / %lld Aktivitäten ausgewählt"
           }
         },
@@ -1045,8 +1045,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%1$lld / %2$lld Modifikationen ausgewählt"
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld Änderungen ausgewählt"
           }
         },
         "en" : {
@@ -1090,8 +1090,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%1$lld × %2$lld · %3$lld"
+            "state" : "translated",
+            "value" : "%1$lld × %2$lld · %3$lld Elemente"
           }
         },
         "en" : {
@@ -1124,7 +1124,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld Aktivitäten"
           }
         },
@@ -1152,8 +1152,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Aktivitäten nicht verändert"
+            "state" : "translated",
+            "value" : "%lld Aktivitäten nicht geändert"
           }
         },
         "es" : {
@@ -1180,7 +1180,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld blockiert verwaiste Entitäten"
           }
         },
@@ -1208,8 +1208,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Buttons"
+            "state" : "translated",
+            "value" : "%lld Schaltflächen"
           }
         },
         "es" : {
@@ -1236,8 +1236,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Anrufe fehlgeschlagen"
+            "state" : "translated",
+            "value" : "%lld Aufrufe fehlgeschlagen"
           }
         },
         "es" : {
@@ -1264,8 +1264,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld verändert das Warten"
+            "state" : "translated",
+            "value" : "%lld Änderungen stehen noch aus"
           }
         },
         "es" : {
@@ -1292,7 +1292,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%1$lld Entitäten · %2$lld Seiten"
           }
         },
@@ -1326,7 +1326,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld Entitäten sind auf dieser Fernbedienung unbekannt"
           }
         },
@@ -1354,8 +1354,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld gescheitert"
+            "state" : "translated",
+            "value" : "%lld fehlgeschlagen"
           }
         },
         "es" : {
@@ -1382,8 +1382,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Schnittstellenelemente"
+            "state" : "translated",
+            "value" : "%lld Bedienelemente"
           }
         },
         "es" : {
@@ -1410,8 +1410,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Artikel"
+            "state" : "translated",
+            "value" : "%lld Elemente"
           }
         },
         "es" : {
@@ -1436,6 +1436,30 @@
     },
     "%lld items copied" : {
       "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Element kopiert"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Elemente kopiert"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Elemente kopiert"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -1490,8 +1514,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Items Cut"
+            "state" : "translated",
+            "value" : "%lld Elemente ausgeschnitten"
           }
         },
         "es" : {
@@ -1518,7 +1542,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld Änderungen"
           }
         },
@@ -1546,8 +1570,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Operationen"
+            "state" : "translated",
+            "value" : "%lld Vorgänge"
           }
         },
         "es" : {
@@ -1574,8 +1598,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Operationen gescheitert"
+            "state" : "translated",
+            "value" : "%lld Vorgänge fehlgeschlagen"
           }
         },
         "es" : {
@@ -1602,8 +1626,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Operationen fehlgeschlagen oder nicht ausgeführt"
+            "state" : "translated",
+            "value" : "%lld Vorgänge fehlgeschlagen oder nicht ausgeführt"
           }
         },
         "es" : {
@@ -1630,8 +1654,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Operationen nicht ausgeführt"
+            "state" : "translated",
+            "value" : "%lld Vorgänge nicht ausgeführt"
           }
         },
         "es" : {
@@ -1658,8 +1682,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Operationen erfolgreich"
+            "state" : "translated",
+            "value" : "%lld Vorgänge erfolgreich"
           }
         },
         "es" : {
@@ -1810,8 +1834,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld Referenzen"
+            "state" : "translated",
+            "value" : "%lld Verweise"
           }
         },
         "es" : {
@@ -1878,7 +1902,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld Sequenzschritte"
           }
         },
@@ -1906,8 +1930,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%1$lld steps, total delay %2$@ s"
+            "state" : "translated",
+            "value" : "%1$lld Schritte, Gesamtverzögerung %2$@ s"
           }
         },
         "en" : {
@@ -1940,8 +1964,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld nicht unterstützte Buttons"
+            "state" : "translated",
+            "value" : "%lld nicht unterstützte Tasten"
           }
         },
         "es" : {
@@ -1968,8 +1992,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%lld nicht unterstützte Referenzen"
+            "state" : "translated",
+            "value" : "%lld nicht unterstützte Verweise"
           }
         },
         "es" : {
@@ -2036,8 +2060,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "⚠️ %1$lld Zuordnungen werden gelöscht (%2$@). Die Schaltflächen der Benutzeroberfläche werden ohne Befehl gehalten und die Widgets der Entität werden gelöscht."
+            "state" : "translated",
+            "value" : "⚠️ %1$lld Zuordnungen werden gelöscht (%2$@). Die Schaltflächen der Benutzeroberfläche bleiben ohne Befehl bestehen und die Widgets der Entität werden gelöscht."
           }
         },
         "en" : {
@@ -2268,7 +2292,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Aktivitäten"
           }
         },
@@ -2336,7 +2360,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Aktivität %1$lld / %2$lld"
           }
         },
@@ -2370,8 +2394,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Aktivität hat sich seit der Vorschau geändert. Reloaden und erneut versuchen."
+            "state" : "translated",
+            "value" : "Die Aktivität hat sich seit der Vorschau geändert. Bitte lade die Seite neu und versuche es erneut."
           }
         },
         "es" : {
@@ -2398,8 +2422,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Tätigkeitseinheiten"
+            "state" : "translated",
+            "value" : "Aktivitäts-Entitäten"
           }
         },
         "es" : {
@@ -2586,8 +2610,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Addition"
+            "state" : "translated",
+            "value" : "Hinzufügen"
           }
         },
         "es" : {
@@ -2614,8 +2638,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Add (%lld)"
+            "state" : "translated",
+            "value" : "Hinzufügen (%lld)"
           }
         },
         "es" : {
@@ -2642,8 +2666,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Addiere %1$@ zu %2$@"
+            "state" : "translated",
+            "value" : "%1$@ zu %2$@ hinzufügen"
           }
         },
         "en" : {
@@ -2676,8 +2700,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hinzufügen einer Gruppe"
+            "state" : "translated",
+            "value" : "Eine Gruppe hinzufügen"
           }
         },
         "es" : {
@@ -2704,8 +2728,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hinzufügen einer neuen Gruppe"
+            "state" : "translated",
+            "value" : "Eine neue Gruppe hinzufügen"
           }
         },
         "es" : {
@@ -2772,8 +2796,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hinzufügen einer Seite"
+            "state" : "translated",
+            "value" : "Eine Seite hinzufügen"
           }
         },
         "es" : {
@@ -2800,8 +2824,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hinzufügen eines Widgets"
+            "state" : "translated",
+            "value" : "Ein Widget hinzufügen"
           }
         },
         "es" : {
@@ -2828,7 +2852,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Hier ein Widget hinzufügen"
           }
         },
@@ -2884,8 +2908,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hinzufügen einer vorhandenen Gruppe"
+            "state" : "translated",
+            "value" : "Eine vorhandene Gruppe hinzufügen"
           }
         },
         "es" : {
@@ -2912,8 +2936,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unternehmen hinzufügen"
+            "state" : "translated",
+            "value" : "Entitäten hinzufügen"
           }
         },
         "es" : {
@@ -2996,8 +3020,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zusätzlicher Ersatz"
+            "state" : "translated",
+            "value" : "Zusätzliche Ersetzungen"
           }
         },
         "es" : {
@@ -3024,7 +3048,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fortgeschritten"
           }
         },
@@ -3177,8 +3201,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Alle Aktivitäten müssen vor einem globalen Ersatz geladen werden."
+            "state" : "translated",
+            "value" : "Alle Aktivitäten müssen vor einer globalen Ersetzung geladen werden."
           }
         },
         "es" : {
@@ -3205,8 +3229,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Alle Unternehmen"
+            "state" : "translated",
+            "value" : "Alle Entitäten"
           }
         },
         "es" : {
@@ -3233,8 +3257,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Alle Anrufe waren erfolgreich"
+            "state" : "translated",
+            "value" : "Alle Aufrufe waren erfolgreich"
           }
         },
         "es" : {
@@ -3261,8 +3285,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Alle von den Aktivitäten verwendeten Entitäten werden von den Integrationen deklariert"
+            "state" : "translated",
+            "value" : "Alle von den Aktivitäten verwendeten Entitäten werden durch die Integrationen gemeldet."
           }
         },
         "es" : {
@@ -3289,8 +3313,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Alle Änderungen wurden angewendet"
+            "state" : "translated",
+            "value" : "Alle Änderungen wurden übernommen"
           }
         },
         "es" : {
@@ -3317,8 +3341,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Alle Seiten werden durch die Standardseiten der Aktivität ersetzt. Die Aktivität wird in der Geschichte zuvor gespeichert."
+            "state" : "translated",
+            "value" : "Alle Seiten werden durch die Standardseiten der Aktivität ersetzt. Die Aktivität wurde zuvor im Verlauf gespeichert."
           }
         },
         "es" : {
@@ -3345,7 +3369,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Alle Typen"
           }
         },
@@ -3373,8 +3397,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ein Icon mit diesem Namen existiert bereits"
+            "state" : "translated",
+            "value" : "Ein Symbol mit diesem Namen existiert bereits"
           }
         },
         "es" : {
@@ -3401,8 +3425,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "und %lld andere Referenzen"
+            "state" : "translated",
+            "value" : "und %lld andere Verweise"
           }
         },
         "es" : {
@@ -3429,7 +3453,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "und %lld andere"
           }
         },
@@ -3457,7 +3481,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "API-Aufrufe"
           }
         },
@@ -3672,8 +3696,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Beantragen"
+            "state" : "translated",
+            "value" : "Anwenden"
           }
         },
         "es" : {
@@ -3700,8 +3724,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Anwenden %lld Modifikationen auf die Fernbedienung?"
+            "state" : "translated",
+            "value" : "%lld Änderungen auf die Fernbedienung übernehmen?"
           }
         },
         "es" : {
@@ -3728,8 +3752,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wenden Sie das Mapping von %@ auf die Fernbedienung an?"
+            "state" : "translated",
+            "value" : "Die Zuordnung von %@ auf die Fernbedienung übernehmen?"
           }
         },
         "es" : {
@@ -3784,8 +3808,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wenden Sie die Sequenzen auf die Fernbedienung an?"
+            "state" : "translated",
+            "value" : "Die Sequenz auf die Fernbedienung übernehmen?"
           }
         },
         "es" : {
@@ -3812,8 +3836,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wenden Sie die Touch-Slider-Konfiguration auf die Fernbedienung an?"
+            "state" : "translated",
+            "value" : "Die Touch-Slider-Konfiguration auf die Fernbedienung übernehmen?"
           }
         },
         "es" : {
@@ -3840,8 +3864,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Anwendung der Änderungen"
+            "state" : "translated",
+            "value" : "Die Änderungen werden übernommen"
           }
         },
         "es" : {
@@ -4042,8 +4066,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zuweisung eines Befehls"
+            "state" : "translated",
+            "value" : "Einen Befehl zuweisen"
           }
         },
         "es" : {
@@ -4110,8 +4134,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Automatik"
+            "state" : "translated",
+            "value" : "Automatisch"
           }
         },
         "es" : {
@@ -4294,7 +4318,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Hintergrund"
           }
         },
@@ -4322,7 +4346,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Hintergrundbild"
           }
         },
@@ -4412,8 +4436,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Button"
+            "state" : "translated",
+            "value" : "Taste"
           }
         },
         "es" : {
@@ -4480,8 +4504,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bearbeiten von Tasten"
+            "state" : "translated",
+            "value" : "Tasten bearbeiten"
           }
         },
         "es" : {
@@ -4536,8 +4560,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Abbrechen aller Änderungen"
+            "state" : "translated",
+            "value" : "Alle Änderungen verwerfen"
           }
         },
         "es" : {
@@ -4592,8 +4616,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nicht gespeicherte Änderungen"
+            "state" : "translated",
+            "value" : "Änderungen nicht gespeichert"
           }
         },
         "es" : {
@@ -4648,8 +4672,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Laden Sie die Fernbedienung vor dem Aktualisieren auf mindestens %@."
+            "state" : "translated",
+            "value" : "Lade die Fernbedienung vor dem Aktualisieren auf mindestens %@ auf."
           }
         },
         "es" : {
@@ -4806,8 +4830,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Überprüfung der Verwendungen des Icons"
+            "state" : "translated",
+            "value" : "Überprüfung der Verwendung des Symbols"
           }
         },
         "es" : {
@@ -4890,7 +4914,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Klima"
           }
         },
@@ -5066,7 +5090,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Farbrad"
           }
         },
@@ -5094,7 +5118,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Farbrad-Widget"
           }
         },
@@ -5122,8 +5146,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Säulen"
+            "state" : "translated",
+            "value" : "Spalten"
           }
         },
         "es" : {
@@ -5150,8 +5174,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bald kommen"
+            "state" : "translated",
+            "value" : "Demnächst verfügbar"
           }
         },
         "es" : {
@@ -5410,8 +5434,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Konfigurationsbearbeitung"
+            "state" : "translated",
+            "value" : "Konfiguration bearbeiten"
           }
         },
         "es" : {
@@ -5534,8 +5558,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mapping bestätigen"
+            "state" : "translated",
+            "value" : "Zuordnung bestätigen"
           }
         },
         "es" : {
@@ -5562,8 +5586,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersatz bestätigen"
+            "state" : "translated",
+            "value" : "Ersetzung bestätigen"
           }
         },
         "es" : {
@@ -5738,7 +5762,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Steuert die Helligkeit, die Lautstärke oder andere unterstützte Werte."
           }
         },
@@ -5806,8 +5830,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kopieren ins Clipboard"
+            "state" : "translated",
+            "value" : "In die Zwischenablage kopiert"
           }
         },
         "es" : {
@@ -5834,7 +5858,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kopie"
           }
         },
@@ -5862,8 +5886,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kopieren Sie alle"
+            "state" : "translated",
+            "value" : "Alle kopieren"
           }
         },
         "es" : {
@@ -5890,8 +5914,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kopieren der Auswahl"
+            "state" : "translated",
+            "value" : "Auswahl kopieren"
           }
         },
         "es" : {
@@ -6002,7 +6026,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Abdeckungen"
           }
         },
@@ -6058,8 +6082,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Erstellen Sie die Seite %@"
+            "state" : "translated",
+            "value" : "Die Seite %@ erstellen"
           }
         },
         "es" : {
@@ -6115,8 +6139,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ernte"
+            "state" : "translated",
+            "value" : "Zuschneiden"
           }
         },
         "es" : {
@@ -6143,8 +6167,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "geerntet"
+            "state" : "translated",
+            "value" : "zugeschnitten"
           }
         },
         "es" : {
@@ -6239,8 +6263,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aktuelle Ausgabe"
+            "state" : "translated",
+            "value" : "Aktuelle Änderung"
           }
         },
         "es" : {
@@ -6307,7 +6331,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Cursor"
           }
         },
@@ -6335,8 +6359,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Benutzerdefinierte Icons"
+            "state" : "translated",
+            "value" : "Benutzerdefinierte Symbole"
           }
         },
         "es" : {
@@ -6397,8 +6421,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Schnitt"
+            "state" : "translated",
+            "value" : "Ausschneiden"
           }
         },
         "es" : {
@@ -6425,8 +6449,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Schneiden Sie die Auswahl"
+            "state" : "translated",
+            "value" : "Auswahl ausschneiden"
           }
         },
         "es" : {
@@ -6494,8 +6518,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verdunkelung"
+            "state" : "translated",
+            "value" : "Abdunkeln"
           }
         },
         "es" : {
@@ -6522,7 +6546,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Datum"
           }
         },
@@ -6579,8 +6603,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ausfall"
+            "state" : "translated",
+            "value" : "Standard"
           }
         },
         "es" : {
@@ -6607,7 +6631,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Standardgröße (%1$lld × %2$lld)"
           }
         },
@@ -6641,7 +6665,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Verzögerung"
           }
         },
@@ -6697,8 +6721,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verzögerung %lld ms"
+            "state" : "translated",
+            "value" : " %lld ms verzögern"
           }
         },
         "es" : {
@@ -6757,6 +6781,24 @@
     },
     "Delete %lld items ?" : {
       "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Element löschen?"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Elemente löschen?"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -6797,6 +6839,34 @@
     },
     "Delete %lld items of %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%#@items@ von %2$@ löschen"
+          },
+          "substitutions" : {
+            "items" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg Element"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg Elemente"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6859,8 +6929,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen Sie sowieso"
+            "state" : "translated",
+            "value" : "Trotzdem löschen"
           }
         },
         "es" : {
@@ -6915,8 +6985,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen der Gruppe"
+            "state" : "translated",
+            "value" : "Die Gruppe löschen"
           }
         },
         "es" : {
@@ -6943,8 +7013,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen Sie die Gruppe %@?"
+            "state" : "translated",
+            "value" : "Die Gruppe %@ löschen?"
           }
         },
         "es" : {
@@ -6971,8 +7041,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen Sie das Icon?"
+            "state" : "translated",
+            "value" : "Das Symbol löschen?"
           }
         },
         "es" : {
@@ -7027,8 +7097,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen der Seite %@"
+            "state" : "translated",
+            "value" : "Die Seite %@löschen"
           }
         },
         "es" : {
@@ -7055,8 +7125,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen Sie die Seite %@?"
+            "state" : "translated",
+            "value" : "Die Seite %@löschen?"
           }
         },
         "es" : {
@@ -7083,8 +7153,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen der Auswahl"
+            "state" : "translated",
+            "value" : "Die Auswahl löschen"
           }
         },
         "es" : {
@@ -7111,8 +7181,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Löschen Sie diesen Artikel?"
+            "state" : "translated",
+            "value" : "Dieses Element löschen?"
           }
         },
         "es" : {
@@ -7223,8 +7293,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Deselect"
+            "state" : "translated",
+            "value" : "Auswahl aufheben"
           }
         },
         "es" : {
@@ -7251,8 +7321,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Alle abwählen"
+            "state" : "translated",
+            "value" : "Alles abwählen"
           }
         },
         "es" : {
@@ -7427,8 +7497,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Direction Pad, OK und zurück"
+            "state" : "translated",
+            "value" : "Steuerkreuz, OK und Zurück"
           }
         },
         "es" : {
@@ -7483,8 +7553,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Rückwurf"
+            "state" : "translated",
+            "value" : "Verwerfen"
           }
         },
         "es" : {
@@ -7511,8 +7581,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verwerfen und erneutes Laden"
+            "state" : "translated",
+            "value" : "Verwerfen und neu laden"
           }
         },
         "es" : {
@@ -7539,8 +7609,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verwerfen Sie die Änderungen"
+            "state" : "translated",
+            "value" : "Die Änderungen verwerfen"
           }
         },
         "es" : {
@@ -7567,8 +7637,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verwerfen Sie die Änderungen?"
+            "state" : "translated",
+            "value" : "Die Änderungen verwerfen?"
           }
         },
         "es" : {
@@ -7595,8 +7665,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verwerfen Sie die Änderungen und verlassen Sie"
+            "state" : "translated",
+            "value" : "Die Änderungen verwerfen und beenden"
           }
         },
         "es" : {
@@ -7623,8 +7693,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verwerfen Sie die wartenden Änderungen?"
+            "state" : "translated",
+            "value" : "Die ausstehenden Änderungen verwerfen?"
           }
         },
         "es" : {
@@ -7719,8 +7789,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Anzeige"
+            "state" : "translated",
+            "value" : "Bildschirm"
           }
         },
         "es" : {
@@ -7775,7 +7845,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Zeigt eine Zahlenentität als Schieberegler oder +/- Tasten an, abhängig von der Entitätspräferenz."
           }
         },
@@ -7803,8 +7873,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zeigt das Kunstwerk, den Titel und die Quelle der Medien und den Fortschritt."
+            "state" : "translated",
+            "value" : "Zeigt das Cover, den Titel und die Quelle der Medien sowie den Fortschritt an."
           }
         },
         "es" : {
@@ -7831,8 +7901,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zeigt die aktuelle Option eines Selects an."
+            "state" : "translated",
+            "value" : "Zeigt die aktuelle Option einer Auswahl-Entität an."
           }
         },
         "es" : {
@@ -7859,7 +7929,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Zeigt die Werte eines Sensors."
           }
         },
@@ -7887,8 +7957,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zeigt die Webseite einer Webview-Entität an. Mindestens 3 × 3 je Tätigkeit."
+            "state" : "translated",
+            "value" : "Zeigt die Webseite einer Webview-Entität an. Mindestens 3 × 3, jeweils eine pro Aktivität."
           }
         },
         "es" : {
@@ -7989,8 +8059,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Doppelpresse"
+            "state" : "translated",
+            "value" : "Doppelklick"
           }
         },
         "es" : {
@@ -8259,8 +8329,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ziehen Sie die Entitäten, um sie neu zu ordnen. Der Wechsel der Gruppe wird durch die Fähigkeiten ihrer Entitäten bestimmt."
+            "state" : "translated",
+            "value" : "Verschiebe die Entitäten, um sie neu zu ordnen. Der Gruppenschalter hängt von den Fähigkeiten ihrer Entitäten ab."
           }
         },
         "es" : {
@@ -8287,8 +8357,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ziehen Sie den Rahmen, um es zu bewegen, und seine Ecken, um es zu verkleinern"
+            "state" : "translated",
+            "value" : "Verschiebe den Rahmen, um ihn zu bewegen und seine Ecken, um seine Größe anzupassen."
           }
         },
         "es" : {
@@ -8315,8 +8385,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ziehen Sie die Gegenstände, um sie neu zu ordnen"
+            "state" : "translated",
+            "value" : "Verschiebe die Elemente, um sie neu anzuordnen"
           }
         },
         "es" : {
@@ -8343,8 +8413,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ziehen Sie die Seiten, um sie neu zu ordnen. Die neuen Seiten haben das Standardraster der Fernbedienung (%1$lld × %2$lld)."
+            "state" : "translated",
+            "value" : "Verschiebe die Seiten, um sie neu anzuordnen. Die neuen Seiten haben das Standardgitter der Fernbedienung (%1$lld × %2$lld)."
           }
         },
         "en" : {
@@ -8377,7 +8447,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Duplikat"
           }
         },
@@ -8433,8 +8503,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Edit"
+            "state" : "translated",
+            "value" : "Bearbeiten"
           }
         },
         "es" : {
@@ -8461,8 +8531,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bearbeiten Aktivität"
+            "state" : "translated",
+            "value" : "Aktivität bearbeiten"
           }
         },
         "es" : {
@@ -8529,8 +8599,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bearbeiten Sie die Konfiguration der Fernbedienung wie der Webkonfigurator"
+            "state" : "translated",
+            "value" : "Bearbeite die Konfiguration der Fernbedienung wie im Web-Konfigurator."
           }
         },
         "es" : {
@@ -8557,8 +8627,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bearbeiten der Gruppe"
+            "state" : "translated",
+            "value" : "Die Gruppe bearbeiten"
           }
         },
         "es" : {
@@ -8585,8 +8655,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bearbeiten Sie den Namen und das Icon"
+            "state" : "translated",
+            "value" : "Den Namen und das Symbol bearbeiten"
           }
         },
         "es" : {
@@ -8613,8 +8683,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bearbeiten der Seite"
+            "state" : "translated",
+            "value" : "Die Seite bearbeiten"
           }
         },
         "es" : {
@@ -8902,7 +8972,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Aktiviert"
           }
         },
@@ -8930,8 +9000,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Geben Sie einen Text ein"
+            "state" : "translated",
+            "value" : "Gib einen Text ein"
           }
         },
         "es" : {
@@ -9078,8 +9148,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nicht einbezogene Unternehmen"
+            "state" : "translated",
+            "value" : "Nicht verwendete Entitäten"
           }
         },
         "es" : {
@@ -9134,8 +9204,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "In Aktivitäten verwendete Entitäten (Buttons, Interface, Sequenzen), aber nicht mehr von den Integrationen deklariert"
+            "state" : "translated",
+            "value" : "Entitäten, die in Aktivitäten verwendet werden (Tasten, Benutzeroberfläche, Sequenzen), aber von den Integrationen nicht mehr gemeldet werden"
           }
         },
         "es" : {
@@ -9203,7 +9273,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Entitätskennung"
+            "value" : "Entity id"
           }
         },
         "es" : {
@@ -9231,8 +9301,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Name des Unternehmens"
+            "state" : "translated",
+            "value" : "Name der Entität"
           }
         },
         "es" : {
@@ -9259,7 +9329,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Entität nicht verfügbar"
           }
         },
@@ -9287,8 +9357,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Art der Stelle"
+            "state" : "translated",
+            "value" : "Entitätstyp"
           }
         },
         "es" : {
@@ -9504,7 +9574,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fehler beim Ändern des Slider-Werts"
+            "value" : "Fehler beim Ändern des Schieberegler-Werts"
           }
         },
         "es" : {
@@ -9571,7 +9641,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Erstellen der Gruppe"
           }
         },
@@ -9627,7 +9697,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Erstellen der Seite"
           }
         },
@@ -9711,7 +9781,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Löschen der Gruppe"
           }
         },
@@ -9767,7 +9837,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Löschen der Seite"
           }
         },
@@ -9875,7 +9945,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Neuordnen der Seiten"
           }
         },
@@ -9993,7 +10063,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Speichern der Entität"
           }
         },
@@ -10021,7 +10091,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Speichern der Gruppe"
           }
         },
@@ -10049,7 +10119,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Speichern der Seite"
           }
         },
@@ -10225,7 +10295,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fehler beim Umschalten der Entität"
           }
         },
@@ -10821,7 +10891,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Ausführungsergebnis"
           }
         },
@@ -11615,8 +11685,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Merkmal"
+            "state" : "translated",
+            "value" : "Funktion"
           }
         },
         "es" : {
@@ -11643,8 +11713,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Füllen"
+            "state" : "translated",
+            "value" : "Ausfüllen"
           }
         },
         "es" : {
@@ -11671,8 +11741,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Füllt die Form des Symbols mit einer Farbe : nützlich für ein dunkles Symbol auf einem transparenten Hintergrund, das auf der Fernbedienung nicht sichtbar wäre."
+            "state" : "translated",
+            "value" : "Füllt die Form des Symbols mit einer Farbe: Nützlich für ein dunkles Symbol auf transparentem Hintergrund, das auf der Fernbedienung sonst nicht sichtbar wäre."
           }
         },
         "es" : {
@@ -11699,8 +11769,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Filter nach Entität"
+            "state" : "translated",
+            "value" : "Nach Entität filtern"
           }
         },
         "es" : {
@@ -11727,8 +11797,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Filter nach Entitätstyp"
+            "state" : "translated",
+            "value" : "Nach Entitätstyp filtern"
           }
         },
         "es" : {
@@ -11948,8 +12018,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Von %1$lld × %2$lld bis %3$lld × %4$lld. Das Raster kann nicht kleiner sein als die Fläche, die von den Gegenständen eingenommen wird (%5$lld × %6$lld)."
+            "state" : "translated",
+            "value" : "Von %lld × %lld bis %lld × %lld. Das Gitter darf nicht kleiner sein als die Fläche, die die Elemente einnehmen (%lld × %lld)."
           }
         },
         "en" : {
@@ -12169,7 +12239,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Netz"
+            "value" : "Gitter"
           }
         },
         "es" : {
@@ -12196,7 +12266,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Gittergröße"
           }
         },
@@ -12224,7 +12294,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Gruppe %@ erstellt"
           }
         },
@@ -12252,7 +12322,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Gruppe %@ gelöscht"
           }
         },
@@ -12280,8 +12350,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gruppe %@ gerettet"
+            "state" : "translated",
+            "value" : "Gruppe %@ gespeichert"
           }
         },
         "es" : {
@@ -12308,7 +12378,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Name der Gruppe"
           }
         },
@@ -12336,7 +12406,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Gruppe nicht verfügbar"
           }
         },
@@ -12364,8 +12434,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gruppierte Modifikation (%lld)"
+            "state" : "translated",
+            "value" : "Gruppierte Änderungen (%lld)"
           }
         },
         "es" : {
@@ -12392,7 +12462,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Gruppen"
           }
         },
@@ -12528,8 +12598,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Geschichte"
+            "state" : "translated",
+            "value" : "Verlauf"
           }
         },
         "es" : {
@@ -12630,8 +12700,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Icon"
+            "state" : "translated",
+            "value" : "Symbol"
           }
         },
         "es" : {
@@ -12658,8 +12728,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Icon Button"
+            "state" : "translated",
+            "value" : "Symbol-Schaltfläche"
           }
         },
         "es" : {
@@ -12686,8 +12756,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Icon von %1$lldx%2$lld Pixeln, auf dem entfernten Hintergrund und auf einem transparenten Hintergrund"
+            "state" : "translated",
+            "value" : "Symbol mit einer Größe von %lldx%lld Pixeln, vor dem Hintergrund der Fernbedienung und vor einem transparenten Hintergrund"
           }
         },
         "en" : {
@@ -12720,7 +12790,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kennung"
           }
         },
@@ -12776,8 +12846,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bilder von Wikimedia Commons: Überprüfen Sie die Lizenz des Bildes, bevor Sie es verwenden."
+            "state" : "translated",
+            "value" : "Bilder von Wikimedia Commons: Überprüfe die Lizenz des Bildes, bevor du es verwendest."
           }
         },
         "es" : {
@@ -12804,8 +12874,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Importieren Sie ein Icon"
+            "state" : "translated",
+            "value" : "Ein Symbol importieren"
           }
         },
         "es" : {
@@ -12832,8 +12902,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "umfassen %@"
+            "state" : "translated",
+            "value" : "%@ verwenden"
           }
         },
         "es" : {
@@ -12860,8 +12930,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Einschließlich %@"
+            "state" : "translated",
+            "value" : "%@ verwenden"
           }
         },
         "es" : {
@@ -12888,8 +12958,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Eingeschlossene Unternehmen"
+            "state" : "translated",
+            "value" : "Entitäten verwenden"
           }
         },
         "es" : {
@@ -12916,8 +12986,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "In die Tätigkeit einbezogen"
+            "state" : "translated",
+            "value" : "In der Aktivität verwendet"
           }
         },
         "es" : {
@@ -13265,8 +13335,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Installation der Firmware …"
+            "state" : "translated",
+            "value" : "Firmware wird installiert…"
           }
         },
         "es" : {
@@ -13501,7 +13571,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Interaktiv"
           }
         },
@@ -13569,8 +13639,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Schnittstellenbearbeitung"
+            "state" : "translated",
+            "value" : "Benutzeroberfläche bearbeiten"
           }
         },
         "es" : {
@@ -13597,8 +13667,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ungültige Daten aus der Fernbedienung"
+            "state" : "translated",
+            "value" : "Ungültige Daten von der Fernbedienung empfangen"
           }
         },
         "es" : {
@@ -13653,8 +13723,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ungültige gespeicherte Tätigkeit"
+            "state" : "translated",
+            "value" : "Ungültige gespeicherte Aktivität"
           }
         },
         "es" : {
@@ -13681,8 +13751,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bleiben"
+            "state" : "translated",
+            "value" : "Behalten"
           }
         },
         "es" : {
@@ -13709,8 +13779,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Halten Sie die Anwendung bis zum Ende der Änderungen offen."
+            "state" : "translated",
+            "value" : "Lass die App bis zum Ende der Änderungen geöffnet"
           }
         },
         "es" : {
@@ -13737,7 +13807,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Etikett"
           }
         },
@@ -13765,7 +13835,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Position des Etiketts"
           }
         },
@@ -13901,7 +13971,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Layout"
           }
         },
@@ -14009,7 +14079,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Lichter"
           }
         },
@@ -14133,8 +14203,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Verladetätigkeiten"
+            "state" : "translated",
+            "value" : "Aktivitäten werden geladen"
           }
         },
         "es" : {
@@ -14229,7 +14299,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Nur Logos und Zeichnungen"
           }
         },
@@ -14319,8 +14389,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Langpresse"
+            "state" : "translated",
+            "value" : "Langes Drücken"
           }
         },
         "es" : {
@@ -14347,8 +14417,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Langes Drücken eines benutzerdefinierten Symbols, um es zu löschen"
+            "state" : "translated",
+            "value" : "Halte ein benutzerdefiniertes Symbol gedrückt, um es zu löschen."
           }
         },
         "es" : {
@@ -14471,8 +14541,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Makrelen"
+            "state" : "translated",
+            "value" : "Makros"
           }
         },
         "es" : {
@@ -14539,7 +14609,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seiten verwalten"
           }
         },
@@ -14567,8 +14637,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "kartographiert"
+            "state" : "translated",
+            "value" : "Zugeordnet"
           }
         },
         "es" : {
@@ -14595,8 +14665,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Marge"
+            "state" : "translated",
+            "value" : "Rand"
           }
         },
         "es" : {
@@ -14623,7 +14693,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Maximal"
           }
         },
@@ -14651,7 +14721,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Maximales Symbol"
           }
         },
@@ -14775,7 +14845,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Medienwiedergabe"
           }
         },
@@ -14859,8 +14929,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media Player Widget"
+            "state" : "translated",
+            "value" : "Medienwiedergabe-Widget"
           }
         },
         "es" : {
@@ -14887,8 +14957,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mediaplayer"
+            "state" : "translated",
+            "value" : "Medienplayer"
           }
         },
         "es" : {
@@ -14999,8 +15069,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media Widget"
+            "state" : "translated",
+            "value" : "Medienwiedergabe-Widget"
           }
         },
         "es" : {
@@ -15083,7 +15153,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Millisekunden"
           }
         },
@@ -15111,7 +15181,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Minimum"
           }
         },
@@ -15139,8 +15209,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mindestsymbol"
+            "state" : "translated",
+            "value" : "Minimales Symbol"
           }
         },
         "es" : {
@@ -15247,7 +15317,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Änderung"
           }
         },
@@ -15275,8 +15345,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Move %lld"
+            "state" : "translated",
+            "value" : "%lld Elemente bewegen"
           }
         },
         "es" : {
@@ -15331,7 +15401,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "ms"
           }
         },
@@ -15721,8 +15791,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Neue Einrichtung"
+            "state" : "translated",
+            "value" : "Neue Entität"
           }
         },
         "es" : {
@@ -15749,7 +15819,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Neue Gruppe"
           }
         },
@@ -15839,7 +15909,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Neue Seite"
           }
         },
@@ -15963,7 +16033,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Nächste Seite"
           }
         },
@@ -16019,7 +16089,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Keine Aktivität"
           }
         },
@@ -16047,7 +16117,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Keine Aktivität auf der Fernbedienung gefunden"
           }
         },
@@ -16075,8 +16145,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kein API Call zum Durchführen"
+            "state" : "translated",
+            "value" : "Es ist kein API-Aufruf erforderlich"
           }
         },
         "es" : {
@@ -16131,7 +16201,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kein Befehl"
           }
         },
@@ -16159,7 +16229,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kein Befehl für diese Entität verfügbar"
           }
         },
@@ -16187,8 +16257,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Keine konfigurierte Entität kann %@ ersetzen"
+            "state" : "translated",
+            "value" : "Keine der konfigurierten Entitäten kann %@ ersetzen"
           }
         },
         "es" : {
@@ -16295,8 +16365,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kein Unternehmen"
+            "state" : "translated",
+            "value" : "Keine Entität"
           }
         },
         "es" : {
@@ -16397,7 +16467,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kein Bild"
           }
         },
@@ -16493,8 +16563,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kein Element auf der Seite. Fügen Sie Entitäten oder Gruppen mit dem +-Button hinzu."
+            "state" : "translated",
+            "value" : "Kein Element auf der Seite. Füge Entitäten oder Gruppen mit dem +-Button hinzu."
           }
         },
         "es" : {
@@ -16577,7 +16647,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Keine Änderung"
           }
         },
@@ -16605,8 +16675,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kein Betrieb"
+            "state" : "translated",
+            "value" : "Kein Vorgang"
           }
         },
         "es" : {
@@ -16633,8 +16703,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kein verwaistes Unternehmen"
+            "state" : "translated",
+            "value" : "Keine verwaiste Entität"
           }
         },
         "es" : {
@@ -16661,8 +16731,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Keine andere Entität des gleichen Typs ist konfiguriert"
+            "state" : "translated",
+            "value" : "Es ist keine weitere Entität desselben Typs konfiguriert."
           }
         },
         "es" : {
@@ -16689,7 +16759,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Keine Seite"
           }
         },
@@ -16717,7 +16787,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Keine Seite ausgewählt"
           }
         },
@@ -16745,7 +16815,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kein Profil"
           }
         },
@@ -16773,7 +16843,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kein Profil auf der Fernbedienung gefunden"
           }
         },
@@ -16943,7 +17013,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kein Schritt"
           }
         },
@@ -16971,8 +17041,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kein Motiv wurde im Bild erkannt"
+            "state" : "translated",
+            "value" : "Im Bild wurde kein Motiv erkannt"
           }
         },
         "es" : {
@@ -16999,7 +17069,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Keine"
           }
         },
@@ -17027,8 +17097,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nicht genug Platz auf dieser Seite"
+            "state" : "translated",
+            "value" : "Auf dieser Seite ist nicht mehr genug Platz"
           }
         },
         "es" : {
@@ -17055,7 +17125,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Nicht ausgeführt"
           }
         },
@@ -17083,8 +17153,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nicht abgebildet"
+            "state" : "translated",
+            "value" : "Nicht zugeordnet"
           }
         },
         "es" : {
@@ -17111,8 +17181,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nicht auf den Seiten des Profils gezeigt %@"
+            "state" : "translated",
+            "value" : "Auf den Seiten des Profils %@ nicht angezeigt"
           }
         },
         "es" : {
@@ -17139,7 +17209,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Nichts zu ändern"
           }
         },
@@ -17168,7 +17238,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BEKANNTMACHUNG"
+            "value" : "NOTICE"
           }
         },
         "es" : {
@@ -17224,8 +17294,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nummer"
+            "state" : "translated",
+            "value" : "Zahl"
           }
         },
         "es" : {
@@ -17252,8 +17322,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Anzahl Widget"
+            "state" : "translated",
+            "value" : "Zahlen-Widget"
           }
         },
         "es" : {
@@ -17360,8 +17430,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Off-Sequenz"
+            "state" : "translated",
+            "value" : "Ausschalt-Sequenz"
           }
         },
         "es" : {
@@ -17451,8 +17521,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Auf Sequenz"
+            "state" : "translated",
+            "value" : "Einschalt-Sequenz"
           }
         },
         "es" : {
@@ -17479,8 +17549,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Pro Aktivität ist nur eine Web View erlaubt"
+            "state" : "translated",
+            "value" : "Pro Aktivität ist nur eine Webview erlaubt"
           }
         },
         "es" : {
@@ -17507,7 +17577,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Nur die Entitäten des gleichen Typs (%@) können ausgewählt werden"
           }
         },
@@ -17535,8 +17605,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nur die enthaltenen Entitäten mit einer Slider-Funktion können ausgewählt werden"
+            "state" : "translated",
+            "value" : "Nur die verwendeten Entitäten mit einer Schieberegler-Funktion können ausgewählt werden"
           }
         },
         "es" : {
@@ -17755,8 +17825,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Operation %1$lld / %2$lld"
+            "state" : "translated",
+            "value" : "Vorgang %1$lld / %2$lld"
           }
         },
         "en" : {
@@ -17789,8 +17859,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Betrieb"
+            "state" : "translated",
+            "value" : "Vorgänge"
           }
         },
         "es" : {
@@ -17845,7 +17915,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Original"
           }
         },
@@ -17873,8 +17943,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Waisenunternehmen"
+            "state" : "translated",
+            "value" : "Verwaiste Entitäten"
           }
         },
         "es" : {
@@ -17901,8 +17971,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Waisenunternehmen"
+            "state" : "translated",
+            "value" : "Verwaiste Entität"
           }
         },
         "es" : {
@@ -17929,8 +17999,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Orphan Entity: nicht durch eine Integration deklariert"
+            "state" : "translated",
+            "value" : "Verwaiste Entität: Von keiner Integration gemeldet"
           }
         },
         "es" : {
@@ -17957,8 +18027,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "andere"
+            "state" : "translated",
+            "value" : "Andere"
           }
         },
         "es" : {
@@ -17985,8 +18055,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Sonstige Unternehmen"
+            "state" : "translated",
+            "value" : "Sonstige Entitäten"
           }
         },
         "es" : {
@@ -18093,7 +18163,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seite %@ erstellt"
           }
         },
@@ -18121,7 +18191,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seite %@ gelöscht"
           }
         },
@@ -18149,7 +18219,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seite %lld"
           }
         },
@@ -18177,7 +18247,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seite %1$lld / %2$lld"
           }
         },
@@ -18211,8 +18281,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Seite %lld / %lld · %lld selected"
+            "state" : "translated",
+            "value" : "Seite %lld / %lld · %lld ausgewählt"
           }
         },
         "es" : {
@@ -18239,8 +18309,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Seitenbezeichnung"
+            "state" : "translated",
+            "value" : "Seitenname"
           }
         },
         "es" : {
@@ -18267,7 +18337,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seite nicht gefunden"
           }
         },
@@ -18295,7 +18365,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seiteneinstellungen"
           }
         },
@@ -18323,7 +18393,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seiten"
           }
         },
@@ -18351,7 +18421,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Parameter"
           }
         },
@@ -18379,8 +18449,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Paste"
+            "state" : "translated",
+            "value" : "Einfügen"
           }
         },
         "es" : {
@@ -18407,8 +18477,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Paste %lld"
+            "state" : "translated",
+            "value" : "%lld Elemente einfügen"
           }
         },
         "es" : {
@@ -18435,8 +18505,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Einfügen %1$lld Elemente in %2$@"
+            "state" : "translated",
+            "value" : "%1$lld Elemente auf %2$@ einfügen"
           }
         },
         "en" : {
@@ -18469,8 +18539,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Paste hier"
+            "state" : "translated",
+            "value" : "Hier einfügen"
           }
         },
         "es" : {
@@ -18497,8 +18567,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Paste im verbleibenden Raum?"
+            "state" : "translated",
+            "value" : "In den verbleibenden Platz einfügen?"
           }
         },
         "es" : {
@@ -18565,7 +18635,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fotos"
           }
         },
@@ -18661,8 +18731,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Play/pause, stop, previous/next (rewind/fast forward auf long press), channel up/down"
+            "state" : "translated",
+            "value" : "Wiedergabe/Pause, Stopp, Vorheriger/Nächster (Zurückspulen/Vorspulen durch langes Drücken), Kanal Hoch/Runter"
           }
         },
         "es" : {
@@ -18881,7 +18951,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Position"
           }
         },
@@ -18943,8 +19013,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Vordefinierte Mappings"
+            "state" : "translated",
+            "value" : "Vordefinierte Zuordnungen"
           }
         },
         "es" : {
@@ -18971,8 +19041,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Vorbereitung der Firmware-Aktualisierungen …"
+            "state" : "translated",
+            "value" : "Firmware-Aktualisierungen werden vorbereitet…"
           }
         },
         "es" : {
@@ -19005,8 +19075,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Vorbereitung der Änderungen"
+            "state" : "translated",
+            "value" : "Die Änderungen werden vorbereitet"
           }
         },
         "es" : {
@@ -19033,7 +19103,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Vorherige Seite"
           }
         },
@@ -19061,7 +19131,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Profil"
           }
         },
@@ -19129,7 +19199,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Profil, das von der App angezeigt wird"
           }
         },
@@ -19687,8 +19757,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Beladung"
+            "state" : "translated",
+            "value" : "Neu laden"
           }
         },
         "es" : {
@@ -19743,8 +19813,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Neuladen der Aktivität"
+            "state" : "translated",
+            "value" : "Die Aktivität wird neu geladen"
           }
         },
         "es" : {
@@ -19869,8 +19939,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Remote 3 nur. Ohne Ziel ist die Standard-Slider-Funktion auf dem Aktivitätsbildschirm aktiv."
+            "state" : "translated",
+            "value" : "Nur Remote 3: Ohne Ziel ist auf der Aktivitäts-Seite die Standard-Schieberegler-Funktion aktiviert."
           }
         },
         "es" : {
@@ -20005,8 +20075,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Fernsymbole"
+            "state" : "translated",
+            "value" : "Fernbedienungssymbole"
           }
         },
         "es" : {
@@ -20357,7 +20427,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Fernbedienungen"
           }
         },
@@ -20425,7 +20495,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Entfernen"
           }
         },
@@ -20453,8 +20523,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen %@"
+            "state" : "translated",
+            "value" : "%@ entfernen"
           }
         },
         "es" : {
@@ -20481,7 +20551,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%@ aus der Aktivität entfernen?"
           }
         },
@@ -20509,8 +20579,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%@ aus den enthaltenen Entitäten entfernen"
+            "state" : "translated",
+            "value" : "%@ aus den verwendeten Entitäten entfernen"
           }
         },
         "es" : {
@@ -20537,8 +20607,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen %@ aus den enthaltenen Entitäten"
+            "state" : "translated",
+            "value" : "%@ aus den verwendeten Entitäten entfernen"
           }
         },
         "es" : {
@@ -20565,8 +20635,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie %1$@ des Buttons %2$@"
+            "state" : "translated",
+            "value" : "%1$@ von der Taste %2$@ entfernen"
           }
         },
         "en" : {
@@ -20599,7 +20669,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld unbenutzte Entitäten aus der Aktivität entfernen?"
           }
         },
@@ -20627,8 +20697,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie alle nicht verwendeten Entitäten"
+            "state" : "translated",
+            "value" : "Alle nicht verwendeten Entitäten entfernen"
           }
         },
         "es" : {
@@ -20655,8 +20725,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aus den enthaltenen Entitäten entfernen: %@"
+            "state" : "translated",
+            "value" : "Aus den verwendeten Entitäten entfernen: %@"
           }
         },
         "es" : {
@@ -20683,7 +20753,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Von der Seite entfernen"
           }
         },
@@ -20711,8 +20781,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie den Befehl"
+            "state" : "translated",
+            "value" : "Den Befehl entfernen"
           }
         },
         "es" : {
@@ -20739,8 +20809,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie die Gruppe %@?"
+            "state" : "translated",
+            "value" : "Die Gruppe %@ entfernen?"
           }
         },
         "es" : {
@@ -20795,8 +20865,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie das Mapping"
+            "state" : "translated",
+            "value" : "Die Zuordnung entfernen"
           }
         },
         "es" : {
@@ -20823,8 +20893,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie das Mapping von %@ ?"
+            "state" : "translated",
+            "value" : "Die Zuordnung von %@ entfernen?"
           }
         },
         "es" : {
@@ -20851,8 +20921,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie das Touch-Slider-Ziel"
+            "state" : "translated",
+            "value" : "Das Touch-Slider-Ziel entfernen"
           }
         },
         "es" : {
@@ -20879,8 +20949,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Beseitigung der transparenten Margen"
+            "state" : "translated",
+            "value" : "Die transparenten Ränder entfernen"
           }
         },
         "es" : {
@@ -20907,8 +20977,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Entfernen Sie die nicht verwendeten Entitäten"
+            "state" : "translated",
+            "value" : "Nicht verwendete Entitäten entfernen"
           }
         },
         "es" : {
@@ -20935,8 +21005,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bestellen Sie die Seiten"
+            "state" : "translated",
+            "value" : "Die Seiten neu anordnen"
           }
         },
         "es" : {
@@ -21003,8 +21073,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersetzen %@"
+            "state" : "translated",
+            "value" : "%@ ersetzen"
           }
         },
         "es" : {
@@ -21031,8 +21101,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersetzen Sie %1$@ durch %2$@"
+            "state" : "translated",
+            "value" : "%1$@ durch %2$@ ersetzen"
           }
         },
         "en" : {
@@ -21065,8 +21135,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersetzen auch %@"
+            "state" : "translated",
+            "value" : "Auch %@ ersetzen"
           }
         },
         "es" : {
@@ -21093,8 +21163,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersetzung durch ein anderes Unternehmen"
+            "state" : "translated",
+            "value" : "Durch eine andere Entität ersetzen"
           }
         },
         "es" : {
@@ -21121,8 +21191,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersetzen Sie die Entität in allen Aktivitäten"
+            "state" : "translated",
+            "value" : "Entität in allen Aktivitäten ersetzen"
           }
         },
         "es" : {
@@ -21149,8 +21219,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Eingeschlossenes Unternehmen ersetzen"
+            "state" : "translated",
+            "value" : "Verwendete Entität ersetzen"
           }
         },
         "es" : {
@@ -21177,8 +21247,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersetzen durch eine andere Entität"
+            "state" : "translated",
+            "value" : "Durch eine andere Entität ersetzen"
           }
         },
         "es" : {
@@ -21205,8 +21275,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ersetztes Unternehmen"
+            "state" : "translated",
+            "value" : "Ersetzte Entität"
           }
         },
         "es" : {
@@ -21233,7 +21303,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Erforderliche Parameter fehlen"
           }
         },
@@ -21261,7 +21331,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Zurücksetzen"
           }
         },
@@ -21289,8 +21359,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zurücksetzen der Seiten"
+            "state" : "translated",
+            "value" : "Die Seiten zurücksetzen"
           }
         },
         "es" : {
@@ -21317,8 +21387,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Seiten zurücksetzen?"
+            "state" : "translated",
+            "value" : "Die Seiten zurücksetzen?"
           }
         },
         "es" : {
@@ -21345,8 +21415,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Größe"
+            "state" : "translated",
+            "value" : "Größe ändern"
           }
         },
         "es" : {
@@ -21373,8 +21443,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Größe eines Artikels ändern"
+            "state" : "translated",
+            "value" : "Die Größe eines Elements ändern"
           }
         },
         "es" : {
@@ -21509,8 +21579,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wiederherstellung"
+            "state" : "translated",
+            "value" : "Wiederherstellen"
           }
         },
         "es" : {
@@ -21537,7 +21607,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Wiederherstellen: %@"
           }
         },
@@ -21565,7 +21635,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Alle Aktivitäten wiederherstellen"
           }
         },
@@ -21593,7 +21663,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Alle Aktivitäten wiederherstellen?"
           }
         },
@@ -21649,8 +21719,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wiederherstellen der Aktivität %@?"
+            "state" : "translated",
+            "value" : "Die Aktivität %@ wiederherstellen?"
           }
         },
         "es" : {
@@ -21873,8 +21943,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Versuch"
+            "state" : "translated",
+            "value" : "Erneut versuchen"
           }
         },
         "es" : {
@@ -21901,8 +21971,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wiederholen Sie die fehlgeschlagenen Operationen"
+            "state" : "translated",
+            "value" : "Die fehlgeschlagenen Vorgänge erneut ausführen"
           }
         },
         "es" : {
@@ -21929,8 +21999,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wiederholen Sie diese Aktivität"
+            "state" : "translated",
+            "value" : "Diese Aktivität erneut ausführen"
           }
         },
         "es" : {
@@ -21985,8 +22055,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reihen"
+            "state" : "translated",
+            "value" : "Zeilen"
           }
         },
         "es" : {
@@ -22206,8 +22276,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Sparen"
+            "state" : "translated",
+            "value" : "Speichern"
           }
         },
         "es" : {
@@ -22262,8 +22332,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Speichern Sie die Aktivität in der Geschichte"
+            "state" : "translated",
+            "value" : "Die Aktivität im Verlauf speichern"
           }
         },
         "es" : {
@@ -22290,8 +22360,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gespeicherte Tätigkeit"
+            "state" : "translated",
+            "value" : "Gespeicherte Aktivität"
           }
         },
         "es" : {
@@ -22318,8 +22388,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Speichern %lld Änderungen..."
+            "state" : "translated",
+            "value" : "%lld Änderungen werden gespeichert…"
           }
         },
         "es" : {
@@ -22442,7 +22512,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Suche"
           }
         },
@@ -22470,8 +22540,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Suchen Sie ein Bild"
+            "state" : "translated",
+            "value" : "Ein Bild suchen"
           }
         },
         "es" : {
@@ -22498,8 +22568,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Suchen Sie ein Bild in Wikimedia Commons oder geben Sie die Adresse eines Bildes ein und validieren Sie es dann. Sie können auch ein Bild aus Ihren Fotos oder aus der Zwischenablage importieren. Das Bild wird vor dem Hochladen auf die Fernbedienung auf %1$lldx%2$lld Pixel verkleinert."
+            "state" : "translated",
+            "value" : "Suche ein Bild auf Wikimedia Commons oder gib die Adresse eines Bildes ein und überprüfe es anschließend. Du kannst auch ein Bild aus deinen Fotos oder aus der Zwischenablage importieren. Das Bild wird vor dem Hochladen auf die Fernbedienung auf eine Größe von %1$lldx%2$lld Pixel skaliert."
           }
         },
         "en" : {
@@ -22640,8 +22710,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Suche im Web oder Bildadresse"
+            "state" : "translated",
+            "value" : "Im Web suchen oder Bildadresse eingeben"
           }
         },
         "es" : {
@@ -22724,8 +22794,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen"
+            "state" : "translated",
+            "value" : "Auswählen"
           }
         },
         "es" : {
@@ -22752,8 +22822,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen Sie einen Befehl"
+            "state" : "translated",
+            "value" : "Wähle einen Befehl aus"
           }
         },
         "es" : {
@@ -22780,8 +22850,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen Sie einen Media Player oder eine Remote Entity (IR, Bluetooth...). Die von der Entität unterstützten Befehle werden vor der Anwendung des Mappings überprüft."
+            "state" : "translated",
+            "value" : "Wähle einen Medienplayer oder eine Fernbedienungs-Entität (IR, Bluetooth...) aus. Vor der Zuordnung wird geprüft, welche Befehle die Entität unterstützt."
           }
         },
         "es" : {
@@ -22848,8 +22918,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen Sie alle"
+            "state" : "translated",
+            "value" : "Alles auswählen"
           }
         },
         "es" : {
@@ -22876,8 +22946,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen Sie eine Entität"
+            "state" : "translated",
+            "value" : "Eine Entität auswählen"
           }
         },
         "es" : {
@@ -22904,8 +22974,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen Sie ein Icon"
+            "state" : "translated",
+            "value" : "Ein Symbol auswählen"
           }
         },
         "es" : {
@@ -22988,8 +23058,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen oder fügen Sie eine Seite des Profils hinzu"
+            "state" : "translated",
+            "value" : "Wähle eine Seite des Profils aus oder füge eine hinzu"
           }
         },
         "es" : {
@@ -23112,8 +23182,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wählen Sie Widget"
+            "state" : "translated",
+            "value" : "Widget auswählen"
           }
         },
         "es" : {
@@ -23208,8 +23278,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ausgewähltes Icon"
+            "state" : "translated",
+            "value" : "Ausgewähltes Symbol"
           }
         },
         "es" : {
@@ -23276,8 +23346,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ausgewählt"
+            "state" : "translated",
+            "value" : "Auswahl-Entitäten"
           }
         },
         "es" : {
@@ -23332,7 +23402,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Sensor"
           }
         },
@@ -23360,7 +23430,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Sensor-Widget"
           }
         },
@@ -23388,7 +23458,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Sensoren"
           }
         },
@@ -23500,7 +23570,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Sequenzen"
           }
         },
@@ -23612,7 +23682,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Legt die Farbe eines Lichts auf einem Rad fest. Mindestens 2 × 2."
           }
         },
@@ -23821,7 +23891,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Einstellungen bleiben erhalten. Die App wird beendet"
+            "value" : "Die Einstellungen bleiben bestehen. Die App wird beendet"
           }
         },
         "es" : {
@@ -23904,8 +23974,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kurzpressen"
+            "state" : "translated",
+            "value" : "Kurzes Drücken"
           }
         },
         "es" : {
@@ -23932,7 +24002,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Kurzes Drücken der physischen Tasten, sofern nicht anders angegeben"
           }
         },
@@ -23960,7 +24030,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "API-Aufrufe anzeigen"
           }
         },
@@ -24016,7 +24086,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Ausführungsergebnis anzeigen"
           }
         },
@@ -24146,7 +24216,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Wiederherstellungs-API-Aufrufe anzeigen"
           }
         },
@@ -24202,7 +24272,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Gespeicherte Aktivität anzeigen"
           }
         },
@@ -24230,8 +24300,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zeigen Sie die Kontrollen"
+            "state" : "translated",
+            "value" : "Die Steuerelemente anzeigen"
           }
         },
         "es" : {
@@ -24258,8 +24328,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Name der Entität anzeigen"
+            "state" : "translated",
+            "value" : "Den Namen der Entität anzeigen"
           }
         },
         "es" : {
@@ -24314,8 +24384,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zeigen Sie das Sensoretikett"
+            "state" : "translated",
+            "value" : "Das Sensor-Etikett anzeigen"
           }
         },
         "es" : {
@@ -24342,8 +24412,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zeigen Sie die Einheit"
+            "state" : "translated",
+            "value" : "Die Einheit anzeigen"
           }
         },
         "es" : {
@@ -24370,8 +24440,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Zeigen Sie den Wert"
+            "state" : "translated",
+            "value" : "Den Wert anzeigen"
           }
         },
         "es" : {
@@ -24398,8 +24468,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Auf den Seiten gezeigt: %@"
+            "state" : "translated",
+            "value" : "Auf den Seiten angezeigt: %@"
           }
         },
         "es" : {
@@ -24466,7 +24536,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Einfache Schaltfläche, die den zugehörigen Befehl ausführt."
           }
         },
@@ -24494,7 +24564,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Größe"
           }
         },
@@ -24522,8 +24592,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Größe und Lage des Gegenstands, im Raster bearbeitet"
+            "state" : "translated",
+            "value" : "Größe und Position des Elements, bearbeitet im Gitter"
           }
         },
         "es" : {
@@ -24550,8 +24620,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Schieber"
+            "state" : "translated",
+            "value" : "Schieberegler"
           }
         },
         "es" : {
@@ -24578,8 +24648,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Slider-Widget"
+            "state" : "translated",
+            "value" : "Schieberegler-Widget"
           }
         },
         "es" : {
@@ -24662,7 +24732,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Einige Änderungen konnten nicht an die Fernbedienung gesendet werden."
           }
         },
@@ -24690,7 +24760,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Einige Änderungen sind fehlgeschlagen"
           }
         },
@@ -24826,7 +24896,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Quadrat"
           }
         },
@@ -25186,7 +25256,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Schritt"
           }
         },
@@ -25214,7 +25284,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Schritt %lld"
           }
         },
@@ -25298,7 +25368,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Stil"
           }
         },
@@ -25568,8 +25638,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wischen Sie eine Entität, um alle ihre Befehle und die Entität aus der Aktivität zu entfernen."
+            "state" : "translated",
+            "value" : "Wische über eine Entität, um alle zugehörigen Befehle sowie die Entität selbst aus der Aktivität zu entfernen."
           }
         },
         "es" : {
@@ -25596,7 +25666,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Schalter"
           }
         },
@@ -25749,8 +25819,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Tippen Sie auf eine Schaltfläche der Fernbedienung oder wählen Sie sie in der Liste aus, um ihre Zuordnung zu bearbeiten"
+            "state" : "translated",
+            "value" : "Tipp auf eine Taste der Fernbedienung oder wähle sie in der Liste aus, um ihre Zuordnung zu bearbeiten."
           }
         },
         "es" : {
@@ -25817,7 +25887,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Ziel"
           }
         },
@@ -25885,7 +25955,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Text"
           }
         },
@@ -25913,7 +25983,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Textschaltfläche"
           }
         },
@@ -25941,8 +26011,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die %lld-Referenzen der Entität werden entfernt: Tastendrücke, Sequenzschritte und Touch-Slider-Ziel. Die Schaltflächen der Benutzeroberfläche werden ohne Befehl gehalten und die Widgets der Entität werden gelöscht."
+            "state" : "translated",
+            "value" : "Die %lld Verweise der Entität werden entfernt: Tastendrücke, Sequenzschritte und das Touch-Slider-Ziel. Die Schaltflächen der Benutzeroberfläche bleiben ohne Befehl bestehen und die Widgets der Entität werden gelöscht."
           }
         },
         "es" : {
@@ -25969,7 +26039,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Die Aktivitäten werden hier vor jeder Änderung gespeichert"
           }
         },
@@ -25997,7 +26067,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Die Aktivität hat keine Benutzeroberflächenseite"
           }
         },
@@ -26025,8 +26095,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Aktivität wird in der Geschichte vor der Änderung gespeichert."
+            "state" : "translated",
+            "value" : "Die Aktivität wird vor der Änderung im Verlauf gespeichert."
           }
         },
         "es" : {
@@ -26053,7 +26123,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Das Hintergrundbild wird auf der Fernbedienung abgedunkelt, so dass der Seitenname lesbar bleibt."
           }
         },
@@ -26081,7 +26151,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Die Zwischenablage enthält kein Bild"
           }
         },
@@ -26109,8 +26179,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die aktuelle Aktivität wird in der Geschichte vor der Restaurierung gespeichert. Die Fehler (z.B. verwaiste Entitäten) werden ignoriert und angezeigt."
+            "state" : "translated",
+            "value" : "Die aktuelle Aktivität wird vor der Wiederherstellung im Verlauf gespeichert. Die Fehler (z. B. verwaiste Entitäten) werden ignoriert und angezeigt."
           }
         },
         "es" : {
@@ -26137,8 +26207,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Doppelpresse kann nicht mit der API bearbeitet werden"
+            "state" : "translated",
+            "value" : "Die doppelten Tastendrücke können nicht mit der API bearbeitet werden"
           }
         },
         "es" : {
@@ -26165,8 +26235,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Entitäten der Befehle werden den enthaltenen Entitäten der Aktivität hinzugefügt. Die Aktivität wird in der Geschichte vor der Änderung gespeichert."
+            "state" : "translated",
+            "value" : "Die Entitäten der Befehle werden den verwendeten Entitäten der Aktivität hinzugefügt. Die Aktivität wird vor der Änderung im Verlauf gespeichert."
           }
         },
         "es" : {
@@ -26194,7 +26264,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Entitäten der Befehle werden zu den enthaltenen Entitäten des Makros hinzugefügt."
+            "value" : "Die Entitäten der Befehle werden zu den verwendeten Entitäten des Makros hinzugefügt."
           }
         },
         "es" : {
@@ -26221,7 +26291,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Die Entitäten der Fernbedienung werden nicht geladen"
           }
         },
@@ -26249,8 +26319,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Entität wird von keinem Befehl oder Widget verwendet: Sie wird nur aus den enthaltenen Entitäten entfernt."
+            "state" : "translated",
+            "value" : "Die Entität wird von keinem Befehl oder Widget verwendet: Sie wird nur aus den verwendeten Entitäten entfernt."
           }
         },
         "es" : {
@@ -26277,8 +26347,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die fehlgeschlagenen Operationen werden wieder so ausgeführt, wie sie sind. Sie können auch später aus der Historie abgerufen werden, beispielsweise nach einer Korrektur auf der Fernbedienung."
+            "state" : "translated",
+            "value" : "Die fehlgeschlagenen Vorgänge werden unverändert erneut ausgeführt. Sie können auch später über den Verlauf erneut versucht werden, beispielsweise nach einer Korrektur an der Fernbedienung"
           }
         },
         "es" : {
@@ -26305,8 +26375,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die fehlgeschlagenen Operationen können beispielsweise nach einer Korrektur auf der Fernbedienung wieder ausgeführt werden."
+            "state" : "translated",
+            "value" : "Die fehlgeschlagenen Vorgänge können erneut ausgeführt werden, beispielsweise nach einer Korrektur an der Fernbedienung"
           }
         },
         "es" : {
@@ -26333,8 +26403,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Das Herunterladen der Firmware kommt nicht mehr voran."
+            "state" : "translated",
+            "value" : "Das Firmware-Download kommt nicht mehr voran."
           }
         },
         "es" : {
@@ -26435,8 +26505,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Das Raster kann nicht kleiner sein als die Fläche, die von den Gegenständen eingenommen wird (%1$lld × %2$lld)."
+            "state" : "translated",
+            "value" : "Das Gitter darf nicht kleiner sein als die Fläche, die die Elemente einnehmen (%1$lld × %2$lld)."
           }
         },
         "en" : {
@@ -26469,8 +26539,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Gruppe wird auch von den Seiten entfernt, die sie zeigen."
+            "state" : "translated",
+            "value" : "Die Gruppe wird außerdem von den Seiten entfernt, auf denen sie angezeigt wird."
           }
         },
         "es" : {
@@ -26497,8 +26567,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Gruppe wird auch in : %@ angezeigt. Das Löschen der Gruppe entfernt sie von allen Seiten."
+            "state" : "translated",
+            "value" : "Die Gruppe wird außerdem unter %@ angezeigt. Durch das Löschen der Gruppe wird diese von allen Seiten entfernt."
           }
         },
         "es" : {
@@ -26525,8 +26595,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Gruppe wird nicht auf einer anderen Seite angezeigt. Einmal entfernt, wird es in den Profilgruppen gehalten."
+            "state" : "translated",
+            "value" : "Die Gruppe wird auf keiner anderen Seite angezeigt. Nach dem Entfernen bleibt sie in den Profilgruppen bestehen."
           }
         },
         "es" : {
@@ -26553,8 +26623,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Gruppen werden durch die Seiten des Profils geteilt. Das Löschen einer Gruppe entfernt sie von allen Seiten."
+            "state" : "translated",
+            "value" : "Die Gruppen werden von den Seiten des Profils gemeinsam genutzt. Durch das Löschen einer Gruppe wird diese von allen Seiten entfernt."
           }
         },
         "es" : {
@@ -26581,8 +26651,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Gruppen der Seite werden im Profil gehalten."
+            "state" : "translated",
+            "value" : "Die Gruppen der Seite bleiben im Profil bestehen."
           }
         },
         "es" : {
@@ -26609,7 +26679,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Das Bild kann nicht gelesen werden"
           }
         },
@@ -26637,8 +26707,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Schnittstelle wird von der Fernbedienung neu geladen. Die bereits gesendeten Änderungen werden beibehalten und können aus der Geschichte wiederhergestellt werden."
+            "state" : "translated",
+            "value" : "Die Benutzeroberfläche wird von der Fernbedienung neu geladen. Die bereits gesendeten Änderungen bleiben bestehen und können über den Verlauf wiederhergestellt werden."
           }
         },
         "es" : {
@@ -26665,8 +26735,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Artikel können nicht an ihrem ursprünglichen Standort platziert werden: Die vorgeschlagene Platzierung wird auf der Seite angezeigt."
+            "state" : "translated",
+            "value" : "Die Elemente können nicht auf ihrem ursprüngliche Position platziert werden: Die vorgeschlagene Position wird auf der Seite angezeigt."
           }
         },
         "es" : {
@@ -26693,8 +26763,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Artikel können nicht an ihrem ursprünglichen Standort platziert werden: Die vorgeschlagene Platzierung wird auf der Seite angezeigt. %lld Elemente können nicht eingefügt werden (nur eine Webansicht pro Aktivität)."
+            "state" : "translated",
+            "value" : "Die Elemente können nicht auf ihrem ursprüngliche Position platziert werden: Die vorgeschlagene Position wird auf der Seite angezeigt. %lld Elemente können nicht eingefügt werden (nur eine Webview pro Aktivität)."
           }
         },
         "es" : {
@@ -26721,8 +26791,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die letzten %lld Modifikationen können wiederhergestellt werden"
+            "state" : "translated",
+            "value" : "Die letzten %lld Änderungen können wiederhergestellt werden"
           }
         },
         "es" : {
@@ -26749,8 +26819,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Der Standort ist nicht frei"
+            "state" : "translated",
+            "value" : "Die Position ist nicht verfügbar"
           }
         },
         "es" : {
@@ -26833,8 +26903,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Der Name und das Icon sind die der Entität: Sie werden überall dort geändert, wo die Entität angezeigt wird (Seiten, Gruppen, Aktivitäten)."
+            "state" : "translated",
+            "value" : "Der Name und das Symbol sind die der Entität: Sie werden überall dort geändert, wo die Entität angezeigt wird (Seiten, Gruppen, Aktivitäten)."
           }
         },
         "es" : {
@@ -26861,7 +26931,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Die Seite wurde gelöscht"
           }
         },
@@ -26889,8 +26959,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Seiten wurden auf der Fernbedienung geändert. Reloaden und erneut versuchen."
+            "state" : "translated",
+            "value" : "Die Seiten wurden auf der Fernbedienung geändert. Neu laden und erneut versuchen."
           }
         },
         "es" : {
@@ -26917,7 +26987,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Die Fernbedienung antwortet nicht, neuer Versuch (%1$lld/%2$lld)..."
           }
         },
@@ -26985,8 +27055,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die ausgewählte Entität wird zu den enthaltenen Entitäten der Aktivität hinzugefügt"
+            "state" : "translated",
+            "value" : "Die ausgewählte Entität wird zu den verwendeten Entitäten der Aktivität hinzugefügt"
           }
         },
         "es" : {
@@ -27013,8 +27083,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Verwendung des Icons konnte nicht überprüft werden"
+            "state" : "translated",
+            "value" : "Die Verwendung des Symbols konnte nicht überprüft werden"
           }
         },
         "es" : {
@@ -27041,8 +27111,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Die Benutzeroberflächenseiten und die Sequenzen werden vollständig gesendet: Die Fernbedienung lehnt sie ab, während sie auf eine verwaiste Entität verweisen. Stornieren Sie alles oder ersetzen Sie auch diese Entitäten."
+            "state" : "translated",
+            "value" : "Die Seiten der Benutzeroberfläche und die Sequenzen werden vollständig gesendet: Die Fernbedienung lehnt sie ab, da sie auf eine verwaiste Entität verweisen. Breche den Vorgang vollständig ab oder ersetze auch diese Entitäten."
           }
         },
         "es" : {
@@ -27069,8 +27139,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Buttons werden von %@ nicht unterstützt und werden nicht geändert"
+            "state" : "translated",
+            "value" : "Diese Tasten werden von %@ nicht unterstützt und werden nicht geändert"
           }
         },
         "es" : {
@@ -27097,7 +27167,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Diese Befehle oder Widget-Funktionen werden von %@ nicht unterstützt und werden nicht geändert."
           }
         },
@@ -27125,8 +27195,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Entitäten sind in der Aktivität enthalten, werden jedoch von keinem Befehl oder Widget verwendet."
+            "state" : "translated",
+            "value" : "Diese Entitäten werden in der Aktivität verwendet, werden jedoch von keinem Befehl oder Widget verwendet."
           }
         },
         "es" : {
@@ -27153,8 +27223,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Entitäten werden von keiner Integration oder Fernbedienung mehr deklariert. Ersetzen Sie sie durch eine andere Entität."
+            "state" : "translated",
+            "value" : "Diese Entitäten werden von keiner Integration oder Fernbedienung mehr gemeldet. Ersetze sie durch eine andere Entität."
           }
         },
         "es" : {
@@ -27181,8 +27251,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Entitäten werden nur von Widgets (Sensor, select, number) verwendet, die keine Einbeziehung der Entität in die Aktivität erfordern."
+            "state" : "translated",
+            "value" : "Diese Entitäten werden nur von Widgets (Sensor, Auswahl, Zahl) verwendet, die keine Verwendung der Entität in die Aktivität erfordern."
           }
         },
         "es" : {
@@ -27209,8 +27279,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Entitäten werden von Befehlen oder Widgets verwendet, die erfordern, dass die Entität in den enthaltenen Entitäten der Aktivität deklariert wird."
+            "state" : "translated",
+            "value" : "Diese Entitäten werden von Befehlen oder Widgets verwendet, die erfordern, dass die Entität in den verwendeten Entitäten der Aktivität enthalten ist."
           }
         },
         "es" : {
@@ -27237,8 +27307,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Referenzen werden nicht unterstützt von %@ : Wählen Sie die Modifikationen derselben Seite oder der Sequenzen aus oder wählen Sie eine andere Entität aus."
+            "state" : "translated",
+            "value" : "Diese Verweise werden von %@ nicht unterstützt: Hebe die Änderungen auf derselben Seite oder in der Sequenzen auf oder wähle eine andere Entität aus."
           }
         },
         "es" : {
@@ -27265,8 +27335,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Referenzen der ersetzten Entität werden nicht geändert: Wählen Sie sie aus oder deaktivieren Sie die Änderungen derselben Seite oder der Sequenzen"
+            "state" : "translated",
+            "value" : "Diese Verweise der ersetzten Entität werden nicht geändert: Wähle sie aus oder hebe die Änderungen auf derselben Seite oder in den Sequenzen auf"
           }
         },
         "es" : {
@@ -27293,8 +27363,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Entität wird von keiner Integration oder Remote deklariert"
+            "state" : "translated",
+            "value" : "Diese Entität wird von keiner Integration oder Fernbedienung gemeldet"
           }
         },
         "es" : {
@@ -27321,7 +27391,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Diese Entität wird von keinem Befehl der Aktivität verwendet"
           }
         },
@@ -27349,8 +27419,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Diese Entität wird von Befehlen oder Widgets verwendet, die ihre Aufnahme in die Aktivität erfordern"
+            "state" : "translated",
+            "value" : "Diese Entität wird von Befehlen oder Widgets verwendet, die ihre Verwendung in der Aktivität erfordern"
           }
         },
         "es" : {
@@ -27377,8 +27447,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Dieses Icon wird verwendet"
+            "state" : "translated",
+            "value" : "Dieses Symbol wird verwendet"
           }
         },
         "es" : {
@@ -27433,8 +27503,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Dieses Profil ist nicht das von der App angezeigte"
+            "state" : "translated",
+            "value" : "Dieses Profil ist nicht dasjenige, das von der App angezeigt wird."
           }
         },
         "es" : {
@@ -27461,8 +27531,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Dadurch wird die gespeicherte Konfiguration jeder Aktivität, einschließlich aller nachfolgenden Änderungen, wiederhergestellt."
+            "state" : "translated",
+            "value" : "Dadurch wird die gespeicherte Konfiguration jeder Aktivität einschließlich aller späteren Änderungen wiederhergestellt."
           }
         },
         "es" : {
@@ -27489,7 +27559,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Dieser Abschnitt ist noch nicht verfügbar"
           }
         },
@@ -27629,8 +27699,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Toggle Widget"
+            "state" : "translated",
+            "value" : "Umschalt-Widget"
           }
         },
         "es" : {
@@ -27657,7 +27727,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Toleranz"
           }
         },
@@ -27685,8 +27755,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Berühren und halten Sie eine Seite, um sie zu verschieben, wischen Sie sie, um sie zu löschen. Ein Profil kann höchstens %lld Seiten enthalten."
+            "state" : "translated",
+            "value" : "Halte eine Seite gedrückt, um sie zu verschieben, und wische darüber, um sie zu löschen. Ein Profil kann maximal %lld Seiten enthalten."
           }
         },
         "es" : {
@@ -27713,8 +27783,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Berührungsschieber"
+            "state" : "translated",
+            "value" : "Touch-Slider"
           }
         },
         "es" : {
@@ -27741,7 +27811,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Konfiguration des Touch-Sliders"
           }
         },
@@ -27769,7 +27839,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Touch-Slider-Ziel"
           }
         },
@@ -27921,8 +27991,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Schaltet ein Element ein oder aus, z. B. ein Licht, die Leistung eines Geräts oder den Stummschaltung."
+            "state" : "translated",
+            "value" : "Schaltet ein Element ein oder aus, z. B. eine Lampe, die Stromversorgung eines Geräts oder die Stummschaltung."
           }
         },
         "es" : {
@@ -28006,7 +28076,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "U Fernbedienung"
+            "value" : "U Remote Control"
           }
         },
         "es" : {
@@ -28186,8 +28256,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unfähig, das Interface zu laden"
+            "state" : "translated",
+            "value" : "Die Benutzeroberfläche kann nicht geladen werden"
           }
         },
         "es" : {
@@ -28214,8 +28284,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unfähig, das Profil zu laden"
+            "state" : "translated",
+            "value" : "Das Profil kann nicht geladen werden"
           }
         },
         "es" : {
@@ -28242,8 +28312,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unfähig, die Aktivität vor der Änderung zu speichern : %@"
+            "state" : "translated",
+            "value" : "Die Aktivität konnte vor der Änderung nicht gespeichert werden : %@"
           }
         },
         "es" : {
@@ -28270,8 +28340,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unfähig, die Aktivitätsgeschichte zu speichern"
+            "state" : "translated",
+            "value" : "Der Aktivitätsverlauf kann nicht gespeichert werden"
           }
         },
         "es" : {
@@ -28447,7 +28517,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Einheitliche Farbe"
           }
         },
@@ -28475,7 +28545,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Einheitliche Änderung"
           }
         },
@@ -28543,7 +28613,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Unbekannter Fehler"
           }
         },
@@ -28627,8 +28697,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nicht unterstützte Referenzen werden nicht geändert. Jede betroffene Aktivität wird in der Geschichte vor der Änderung gespeichert."
+            "state" : "translated",
+            "value" : "Nicht unterstützte Verweise werden nicht geändert. Jede betroffene Aktivität wird vor der Änderung im Verlauf gespeichert."
           }
         },
         "es" : {
@@ -28655,8 +28725,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nicht genutzte Einheiten"
+            "state" : "translated",
+            "value" : "Nicht verwendete Entitäten"
           }
         },
         "es" : {
@@ -28739,8 +28809,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aktualisieren Sie ein Element von %@"
+            "state" : "translated",
+            "value" : "Ein Element von %@ aktualisieren"
           }
         },
         "es" : {
@@ -28879,8 +28949,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aktualisieren Sie die Buttons %@"
+            "state" : "translated",
+            "value" : "Die Schaltflächen von %@ aktualisieren"
           }
         },
         "es" : {
@@ -28907,8 +28977,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aktualisieren Sie die Seite %@"
+            "state" : "translated",
+            "value" : "Die Seite von %@ aktualisieren"
           }
         },
         "es" : {
@@ -28935,8 +29005,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aktualisierung der Sequenzen"
+            "state" : "translated",
+            "value" : "Die Sequenzen aktualisieren"
           }
         },
         "es" : {
@@ -28963,8 +29033,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aktualisieren Sie den Touch Slider"
+            "state" : "translated",
+            "value" : "Den Touch Slider aktualsieren"
           }
         },
         "es" : {
@@ -28991,8 +29061,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Aktualisieren Sie die Benutzeroberflächenseite %@"
+            "state" : "translated",
+            "value" : "Die Benutzeroberflächen-Seite von %@ aktualisieren"
           }
         },
         "es" : {
@@ -29149,8 +29219,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Upload"
+            "state" : "translated",
+            "value" : "Hochladen"
           }
         },
         "es" : {
@@ -29177,8 +29247,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Laden Sie Hintergrundbilder mit dem Webkonfigurator in die Fernbedienung hoch"
+            "state" : "translated",
+            "value" : "Hintergrundbilder mit dem Web-Konfigurator auf die Fernbedienung hochladen"
           }
         },
         "es" : {
@@ -29357,8 +29427,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gebrauchte Entitäten"
+            "state" : "translated",
+            "value" : "Verwendete Entitäten"
           }
         },
         "es" : {
@@ -29385,7 +29455,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Verwendete Entitäten ohne Einbeziehung"
           }
         },
@@ -29413,8 +29483,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Benutzerschnittstelle"
+            "state" : "translated",
+            "value" : "Benutzeroberfläche"
           }
         },
         "es" : {
@@ -29583,8 +29653,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Volumen"
+            "state" : "translated",
+            "value" : "Lautstärke"
           }
         },
         "es" : {
@@ -29639,8 +29709,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Volume up/down und stumm"
+            "state" : "translated",
+            "value" : "Lautstärke hoch/runter und Stummschaltung"
           }
         },
         "es" : {
@@ -29736,7 +29806,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "WARNUNG"
+            "value" : "WARNING"
           }
         },
         "es" : {
@@ -29792,8 +29862,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Webansicht"
+            "state" : "translated",
+            "value" : "Webview"
           }
         },
         "es" : {
@@ -29820,8 +29890,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Web View Widget"
+            "state" : "translated",
+            "value" : "Webview-Widget"
           }
         },
         "es" : {
@@ -29848,7 +29918,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Weiß"
           }
         },
@@ -29876,8 +29946,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gesamtbild"
+            "state" : "translated",
+            "value" : "Gesamtes Bild"
           }
         },
         "es" : {
@@ -29944,8 +30014,8 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ohne Befehl wird der Button nur angezeigt"
+            "state" : "translated",
+            "value" : "Ohne Befehl, der Button wird nur angezeigt"
           }
         },
         "es" : {
@@ -30000,7 +30070,7 @@
       "localizations" : {
         "de" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Zoom (%)"
           }
         },
