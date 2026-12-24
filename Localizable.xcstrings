@@ -2929,7 +2929,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktivittät hinzufügen"
+            "value" : "Aktivität hinzufügen"
           }
         },
         "fr" : {
@@ -17834,7 +17834,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den Tasten und der Benutzeroberfläche der Fernbedienung können ausschließlich die Befehle der Fernbedienung zugewiesen werden."
+            "value" : "Den Tasten und der Benutzeroberfläche können ausschließlich die Befehle der Fernbedienungsentität zugewiesen werden."
           }
         },
         "fr" : {
@@ -28380,7 +28380,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nicht verwendeten Entitäten ausschalten"
+            "value" : "Nicht verwendete Entitäten ausschalten"
           }
         },
         "fr" : {
