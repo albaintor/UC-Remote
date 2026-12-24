@@ -1960,6 +1960,16 @@
         }
       }
     },
+    "%lld types" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld types"
+          }
+        }
+      }
+    },
     "%lld unsupported buttons" : {
       "localizations" : {
         "de" : {
@@ -2446,6 +2456,16 @@
         }
       }
     },
+    "Activity groups" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Groupes d’activités"
+          }
+        }
+      }
+    },
     "Activity is not running" : {
       "localizations" : {
         "de" : {
@@ -2482,6 +2502,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "活动未运行"
+          }
+        }
+      }
+    },
+    "Activity not available" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activité indisponible"
           }
         }
       }
@@ -2872,6 +2902,16 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "在此添加一个部件"
+          }
+        }
+      }
+    },
+    "Add activities" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter des activités"
           }
         }
       }
@@ -3389,6 +3429,16 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "各类"
+          }
+        }
+      }
+    },
+    "Always" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toujours"
           }
         }
       }
@@ -4090,6 +4140,16 @@
         }
       }
     },
+    "Authentication failed: sync settings from iPhone" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Echec de l’authentification : synchroniser les réglages depuis l’iPhone"
+          }
+        }
+      }
+    },
     "AUTO" : {
       "localizations" : {
         "de" : {
@@ -4366,6 +4426,26 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "背景图像"
+          }
+        }
+      }
+    },
+    "Between skipped commands" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entre les commandes ignorées"
+          }
+        }
+      }
+    },
+    "Bluetooth remotes" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Télécommandes Bluetooth"
           }
         }
       }
@@ -5302,6 +5382,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "图标"
+          }
+        }
+      }
+    },
+    "Commands (%lld)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commandes (%lld)"
           }
         }
       }
@@ -12814,6 +12904,26 @@
         }
       }
     },
+    "If in the off sequence" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si dans la séquence d'arrêt"
+          }
+        }
+      }
+    },
+    "If the previous command is skipped" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si la commande précédente est ignorée"
+          }
+        }
+      }
+    },
     "Image" : {
       "localizations" : {
         "de" : {
@@ -13063,6 +13173,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "资料"
+          }
+        }
+      }
+    },
+    "Infrared remotes" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Télécommandes infrarouge"
           }
         }
       }
@@ -13501,6 +13621,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "集成安装失败"
+          }
+        }
+      }
+    },
+    "Integration remotes" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Télécommandes d’intégrations"
           }
         }
       }
@@ -15787,6 +15917,16 @@
         }
       }
     },
+    "Never" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jamais"
+          }
+        }
+      }
+    },
     "New entity" : {
       "localizations" : {
         "de" : {
@@ -16491,6 +16631,16 @@
         }
       }
     },
+    "No infrared, Bluetooth or integration remote on the remote" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune entité télécommande infrarouge, Bluetooth ou d’intégration sur la télécommande"
+          }
+        }
+      }
+    },
     "No installable firmware update was found." : {
       "localizations" : {
         "de" : {
@@ -16897,6 +17047,16 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "未找到释放"
+          }
+        }
+      }
+    },
+    "No remote" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune télécommande"
           }
         }
       }
@@ -17573,6 +17733,16 @@
         }
       }
     },
+    "Only the commands of the remote can be assigned to its buttons and its user interface." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seules les commandes de la télécommande peuvent être assignées aux boutons et l'interface"
+          }
+        }
+      }
+    },
     "Only the entities of the same type (%@) can be selected" : {
       "localizations" : {
         "de" : {
@@ -17956,7 +18126,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Entités orphelins"
+            "value" : "Entités orphelines"
           }
         },
         "zh" : {
@@ -18723,6 +18893,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "播放媒体QQ错误"
+          }
+        }
+      }
+    },
+    "Play/Pause" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lecture/Pause"
           }
         }
       }
@@ -20973,6 +21153,16 @@
         }
       }
     },
+    "Remove the turn on delays" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer les délais à l’allumage"
+          }
+        }
+      }
+    },
     "Remove the unused entities" : {
       "localizations" : {
         "de" : {
@@ -22103,6 +22293,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "运行宏"
+          }
+        }
+      }
+    },
+    "Run the off sequence without the used entities" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exécuter la séquence d’arrêt en excluant les entités encore utilisées"
           }
         }
       }
@@ -25634,6 +25834,16 @@
         }
       }
     },
+    "Swipe an activity to remove it from the group." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glisser une activité pour la retirer du groupe."
+          }
+        }
+      }
+    },
     "Swipe an entity to remove all its commands and the entity from the activity." : {
       "localizations" : {
         "de" : {
@@ -25686,6 +25896,26 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "开关"
+          }
+        }
+      }
+    },
+    "Switching between activities" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bascule entre les activités"
+          }
+        }
+      }
+    },
+    "Switching between the activities of a group only turns on or off the required entities. Swipe a group to delete it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basculer entre les activités d’un groupe active ou désactive les entités requises. Glisser un groupe pour le supprimer."
           }
         }
       }
@@ -26063,6 +26293,16 @@
         }
       }
     },
+    "The activities of the group are kept." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les activités du groupe sont conservées."
+          }
+        }
+      }
+    },
     "The activity doesn't have any user interface page" : {
       "localizations" : {
         "de" : {
@@ -26199,6 +26439,16 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "目前的活动在恢复前的历史中保存下来. 错误(如孤儿实体)被忽略并显示."
+          }
+        }
+      }
+    },
+    "The delays of the on sequence of the new activity can be removed when the entities are already on. The entities of the previous activity which are not used by the new activity can be turned off." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les délais de la séquence d’allumage de la nouvelle activité peuvent être retirés quand les entités sont déjà actives. Les entités de l’activité précédente qui ne sont pas utilisées dans la nouvelle activité peuvent être éteintes."
           }
         }
       }
@@ -26979,6 +27229,16 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "页面已修改在远程上 。 重新装弹再试一次"
+          }
+        }
+      }
+    },
+    "The remote doesn't declare any command." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La télécommande ne déclare aucune commande."
           }
         }
       }
@@ -27955,6 +28215,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "关机"
+          }
+        }
+      }
+    },
+    "Turn off the unused entities" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter les entités inutilisées"
           }
         }
       }
