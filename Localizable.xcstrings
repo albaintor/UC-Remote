@@ -1962,6 +1962,12 @@
     },
     "%lld types" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Typen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2458,6 +2464,12 @@
     },
     "Activity groups" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivitätsgruppen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2508,6 +2520,12 @@
     },
     "Activity not available" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivität nicht verfügbar"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2908,6 +2926,12 @@
     },
     "Add activities" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivität hinzufügen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3435,6 +3459,12 @@
     },
     "Always" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immer"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4142,6 +4172,12 @@
     },
     "Authentication failed: sync settings from iPhone" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Authentifizierung fehlgeschlagen: Einstellungen vom iPhone synchronisieren"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4432,6 +4468,12 @@
     },
     "Between skipped commands" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischen übersprungenen Befehlen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4442,6 +4484,12 @@
     },
     "Bluetooth remotes" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth-Fernbedienungen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5388,6 +5436,12 @@
     },
     "Commands (%lld)" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehle (%lld)"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12906,6 +12960,12 @@
     },
     "If in the off sequence" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Ausschalt-Sequenz"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12916,6 +12976,12 @@
     },
     "If the previous command is skipped" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn der vorherige Befehl übersprungen wird"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13179,6 +13245,12 @@
     },
     "Infrared remotes" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Infrarot-Fernbedienungen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13627,6 +13699,12 @@
     },
     "Integration remotes" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Integrations-Fernbedienungen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15919,6 +15997,12 @@
     },
     "Never" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16633,6 +16717,12 @@
     },
     "No infrared, Bluetooth or integration remote on the remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf der Fernbedienung gibt es keine Infrarot-, Bluetooth- oder Integrations-Fernbedienungsentitäten"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17053,6 +17143,12 @@
     },
     "No remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Fernbedienung"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17735,6 +17831,12 @@
     },
     "Only the commands of the remote can be assigned to its buttons and its user interface." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Den Tasten und der Benutzeroberfläche können ausschließlich die Befehle der Fernbedienungsentität zugewiesen werden."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18899,6 +19001,12 @@
     },
     "Play/Pause" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiedergabe/Pause"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21155,6 +21263,12 @@
     },
     "Remove the turn on delays" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Einschaltverzögerungen entfernen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -22299,6 +22413,12 @@
     },
     "Run the off sequence without the used entities" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Ausschalt-Sequenz ohne die verwendeten Entitäten ausführen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25836,6 +25956,12 @@
     },
     "Swipe an activity to remove it from the group." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wische über eine Aktivität, um sie aus der Gruppe zu entfernen."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25902,6 +26028,12 @@
     },
     "Switching between activities" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wechsel zwischen Aktivitäten"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25912,6 +26044,12 @@
     },
     "Switching between the activities of a group only turns on or off the required entities. Swipe a group to delete it." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Wechseln zwischen den Aktivitäten einer Gruppe werden lediglich die entsprechenden Entitäten ein- oder ausgeschaltet. Wische über eine Gruppe, um sie zu löschen."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26295,6 +26433,12 @@
     },
     "The activities of the group are kept." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Aktivitäten der Gruppe bleiben bestehen."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26445,6 +26589,12 @@
     },
     "The delays of the on sequence of the new activity can be removed when the entities are already on. The entities of the previous activity which are not used by the new activity can be turned off." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Verzögerungen in der Einschalt-Sequenz der neuen Aktivität können entfernt werden, wenn die Entitäten bereits eingeschaltet sind. Die Entitäten der vorherigen Aktivität, die von der neuen Aktivität nicht verwendet werden, können ausgeschaltet werden."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -27235,6 +27385,12 @@
     },
     "The remote doesn't declare any command." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Fernbedienung meldet keine Befehle."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -28221,6 +28377,12 @@
     },
     "Turn off the unused entities" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verwendete Entitäten ausschalten"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
